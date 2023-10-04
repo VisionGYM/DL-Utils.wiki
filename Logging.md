@@ -9,8 +9,9 @@ If you want to know how to set it up, Follow this LINK.
 
 ```python
 import gdrive
-from gerror import Error
-err = gdrive.upload_to_drive(req_path)
-if err != Error.NONE:
-    False Logic 
+
+# NOTE! 
+# NEED 'r' character first of line. 
+req_path = r"C:\Users\path\to\path"
+gdrive.upload_to_drive(req_path)
 ```
