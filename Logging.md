@@ -9,5 +9,8 @@ If you want to know how to set it up, Follow this LINK.
 
 ```python
 import gdrive
+from gerror import Error
 err = gdrive.upload_to_drive(req_path)
+if err != Error.NONE:
+    False Logic 
 ```
